@@ -23,7 +23,7 @@ For a maximally mixed logical input the conditional data output is maximally mix
 ```math
 \frac{k-H(L|MSY)}{n}
 =\frac{k-\sum_{ys}\left[\sum_\ell h(A_{ys\ell})-h(A_{ys})\right]}{n},
-\qquad h(A)=-\operatorname{Tr}(A\log_2 A).
+\qquad h(A)=-\mathrm{Tr}(A\log_2 A).
 ```
 
 The matrices are subnormalized and their total trace over all branches is one. This expression retains the quantum side information pending the decoding. A positive value is an achievable outer hashing rate: treat each inner block as one flagged logical Pauli channel and apply random stabilizer hashing with classical–quantum side information [as in the syndrome-first decoder](syndrome-first.md). For the raw hashing comparison use $`1-H(E^n|MY)/n`$, keeping the physical error labels separate.
@@ -56,7 +56,7 @@ K=\begin{pmatrix}
 \qquad J=\frac1{\sqrt2}\begin{pmatrix}0&1&0&0\\0&0&1&0\end{pmatrix}.
 ```
 
-Take $`U`$ over the eight unitaries $`(\operatorname{diag}(1,u)\otimes\operatorname{diag}(1,v))\mathrm{SWAP}^d`$, with $`u,v\in\{+1,-1\}`$ and $`d\in\{0,1\}`$. The outcomes are $`\sqrt{p/2}\, K U`$ and $`\sqrt{(1-p)/2}\, J U`$ for each $`U`$. Averaging the effects over $`U`$ removes the off-diagonal entries and equates the middle diagonals. The two end diagonals of the weighted average are $`pa=1/4`$. Its trace is one, so the middle diagonals are also $`1/4`$ and the outcome effects sum to identity. Each map has only a two-dimensional residual.
+Take $`U`$ over the eight unitaries $`(\mathrm{diag}(1,u)\otimes\mathrm{diag}(1,v))\mathrm{SWAP}^d`$, with $`u,v\in\{+1,-1\}`$ and $`d\in\{0,1\}`$. The outcomes are $`\sqrt{p/2}\, K U`$ and $`\sqrt{(1-p)/2}\, J U`$ for each $`U`$. Averaging the effects over $`U`$ removes the off-diagonal entries and equates the middle diagonals. The two end diagonals of the weighted average are $`pa=1/4`$. Its trace is one, so the middle diagonals are also $`1/4`$ and the outcome effects sum to identity. Each map has only a two-dimensional residual.
 
 To find the instrument, the [verifier](../verification/trine_pilot.py) searched over normalized complex $`2\times 4`$ outcome operators. The cost is homogeneous in the effect. The symmetry that swaps $`X`$ and $`Y`$ at either site and interchanges the two sites preserves the syndrome and permutes the logical classes. Averaging each trial effect over these symmetries reduces completeness to two diagonal moment constraints and normalization. A linear program selects a distribution on candidate representatives; multistart nonlinear minimization searches for improving representatives. The coefficients above give a compact reproducible candidate from the observed family. This procedure supplies a feasible value. Global optimality of the instrument is unproved.
 
