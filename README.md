@@ -9,6 +9,8 @@
 
 The first row is a finite-block obstruction. For any block size, a shared-flag extension lets two hypothetical data receivers obtain the same classical measurement record. The entanglement fidelity of either receiver is at most $\tfrac34$ for one logical qubit. In the second row, the data syndrome narrows the set of possible error strings before the flags are measured. Data and flag registers exchange classical messages, and the optimal construction uses a collective measurement within the flag register.
 
+Individual flag measurements also give a positive rate. A five-use repetition code chooses a measurement basis for each flag using four syndrome bits. Its logical output supports rates approaching $0.0113032$ qubits per physical use with outer hashing.
+
 ## Read the science
 
 | Question | Route |

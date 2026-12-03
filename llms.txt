@@ -1,0 +1,19 @@
+# Quantum Trine Flag Capacity
+
+> One physical data qubit and one nonorthogonal trine error flag per use. Every blockwise measurement of the flags before data or syndrome access makes the resulting channel antidegradable. A stabilizer-syndrome-first decoder reaches the equatorial channel capacity log2(4/3) using classical communication between separate data and flag registers.
+
+## Read
+
+- [Scientific account](science/README.md): guide to the proofs and their dependencies.
+- [Model](science/model.md): error ensemble, timing, rate and memory conventions.
+- [Shared quantum flag](science/shared-extension.md): all-block measured-flag no-go and finite fidelity cap.
+- [Coherent capacity](science/degradability.md): degradability and exact rate within its stated parameter interval.
+- [Syndrome-first decoding](science/syndrome-first.md): random stabilizers, syndrome-conditioned flag readout and Pauli recovery.
+- [Resources](science/resources.md): rates with retained quantum flag memory and early syndrome information.
+- [Robustness](science/robustness.md): noisy flags and a neighborhood of split-output channels.
+
+## Study and reproduce
+
+- [Learning route](learning/README.md): shared milestones and the single Watrous educational anchor.
+- [Verification](verification/README.md): reproduction commands and their proof boundaries.
+- [Related work](references/RELATED_WORK.md): inherited model, cloning and coding tools.

@@ -30,7 +30,7 @@ The restriction applies to the timing of decoder access. It leaves arbitrary enc
 
 The [shared-flag extension](shared-extension.md) proves that flags-before-data gives a two-extendible channel at every block size for every $t$. A code of logical dimension $K$ then has entanglement fidelity at most $(1+1/K)/2$. Standard vanishing-error transmission gives zero quantum capacity in this order.
 
-For $1/3\le t\le2/3$, the [entanglement-breaking complement](degradability.md) and Pauli covariance give the exact capacity
+The [degrading-map proof](degradability.md) establishes degradability exactly for $1/5\le t\le4/5$. The complement is entanglement-breaking precisely for $1/3\le t\le2/3$. On the full degradable interval, Pauli covariance gives the exact capacity
 
 ```math
 Q(\mathcal N_t)=1+h_2(t)-\log_2 3,
@@ -38,4 +38,4 @@ Q(\mathcal N_t)=1+h_2(t)-\log_2 3,
 h_2(t)=-t\log_2t-(1-t)\log_2(1-t).
 ```
 
-The [syndrome-first decoder](syndrome-first.md) achieves every rate below the right-hand side. Its asymptotic argument uses random stabilizers and a syndrome-conditioned POVM on the flags. The theorem charges channel uses and records the direction of classical control. The [resource account](resources.md) addresses sustained quantum flag memory separately from the circuit complexity of a collective flag measurement.
+The [syndrome-first decoder](syndrome-first.md) achieves every positive rate below the right-hand side wherever the expression is positive. Its asymptotic argument uses random stabilizers and a syndrome-conditioned POVM on the flags. At the equator, a five-use repetition code followed by outer hashing also produces a positive rate with individual flag measurements. The [resource account](resources.md) addresses sustained quantum flag memory, early syndrome bits, and the circuit assumptions of the decoders.
