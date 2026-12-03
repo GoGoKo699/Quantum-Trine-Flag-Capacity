@@ -10,6 +10,8 @@
 - [Coherent capacity](science/degradability.md): degradability and exact rate within its stated parameter interval.
 - [Syndrome-first decoding](science/syndrome-first.md): random stabilizers, syndrome-conditioned flag readout and Pauli recovery.
 - [Resources](science/resources.md): rates with retained quantum flag memory and early syndrome information.
+- [Matched trine memory](science/matched-memory.md): finite encoded tests at half a flag qubit per use.
+- [Raw error-string hashing converse](science/memory-converse.md): exact equatorial hashing frontier for collective early flag instruments.
 - [Robustness](science/robustness.md): noisy flags and a neighborhood of split-output channels.
 
 ## Study and reproduce

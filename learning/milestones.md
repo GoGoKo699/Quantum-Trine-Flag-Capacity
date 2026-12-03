@@ -178,7 +178,7 @@ The first twelve milestones develop the vocabulary needed to compare a physical 
 
 **Understanding target.** Distinguish early syndrome bits, the number of retained quantum flag systems, the storage of classical outcomes, and the complexity of the flag measurement. Explain why at most $q$ qubits per use can be transmitted when only $q$ qubits of flag memory per use survive the boundary. Contrast the storage bound with a protocol that waits for an early syndrome.
 
-**Dependencies and connection.** Use M12, M19 and M28. The capacity separation fixes what the two extreme orders can achieve while leaving implementation resources as their own questions. See the [resource analysis](../science/resources.md).
+**Dependencies and connection.** Use M12, M19 and M28. The capacity separation fixes what the two extreme orders can achieve while leaving implementation resources as their own questions. See the [resource analysis](../science/resources.md). Then derive the $q=1/2$ [matched-memory comparison](../science/matched-memory.md). Identify which entropy still counts the full error string and which merges stabilizer cosets. Explain why the [raw hashing bound](../science/memory-converse.md) covers collective flag instruments while leaving the rate of general encoded inputs open.
 
 ### M30 · How do the converse and decoder fit together?
 

@@ -13,7 +13,7 @@ Q(t)\min\left\{1,\frac{q}{h_2(t)}\right\}
 \ \le Q_{\mathrm{mem}}(q)\le \min\{Q(t),q\}.
 ```
 
-In particular, the capacity is positive for every fixed $q>0$ there. It is zero under sublinear retained quantum memory, and it equals the unrestricted capacity once $`q\ge h_2(t)`$. These bounds leave the capacity within the positive-memory interval open.
+In particular, the capacity is positive for every fixed $q>0$ there. It is zero under sublinear retained quantum memory, and it equals the unrestricted capacity once $`q\ge h_2(t)`$. These bounds leave the capacity within the positive-memory interval open. At the equator, the [raw-error converse](memory-converse.md) fixes the hashing bound based on recovery of the entire physical error string. The [encoded tests](matched-memory.md) examine the distinct question of whether stabilizer degeneracy can improve on that bound.
 
 ### Converse
 

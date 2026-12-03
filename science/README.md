@@ -7,6 +7,7 @@ The data and flag registers arrive on separate interfaces. The mathematical ques
 3. [Degradability](degradability.md) derives the exact full capacity in the certified range.
 4. [Syndrome-first decoding](syndrome-first.md) constructs an error decoder using classical control between registers.
 5. [Memory and syndrome resources](resources.md) quantifies the cost of retaining part of the flag register.
-6. [Robustness](robustness.md) keeps the zero-versus-positive separation under flag noise and small general perturbations.
+6. [Matched trine memory](matched-memory.md) separates raw error-string hashing from coherent information of degenerate encoded inputs.
+7. [Robustness](robustness.md) keeps the zero-versus-positive separation under flag noise and small general perturbations.
 
 The all-block converse comes from a shared quantum register that becomes copyable once measured. The capacity formula and the decoder then identify what the timing restriction costs. [Related work](../references/RELATED_WORK.md) credits the inherited channel model, cloning transform, and coding ingredients.
