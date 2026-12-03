@@ -11,6 +11,12 @@ The first row is a finite-block obstruction. For any block size, a shared-flag e
 
 Individual flag measurements also give a positive rate. A five-use repetition code chooses a measurement basis for each flag using four syndrome bits. Its logical output supports rates approaching $0.0113032$ qubits per physical use with outer hashing.
 
+## Retained flag memory
+
+For `q` retained flag qubits per use, the raw error-string hashing frontier is $`q\log_2(4/3)`$ for $`0\le q\le1`$. The proof covers collective early instruments. At a hard budget of half a flag qubit per use, a two-use ZZ repetition code and a joint early instrument achieve 0.1822358 qubits per use, below the benchmark of 0.2075187. The capacity of arbitrary encoded inputs at intermediate memory remains open.
+
+See the [matched-memory investigation](science/matched-memory.md) and the commuting binary phase-error comparison in [Quantum-Flag-Memory-Capacity](https://github.com/GoGoKo699/Quantum-Flag-Memory-Capacity).
+
 ## Read the science
 
 | Question | Route |

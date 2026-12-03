@@ -30,3 +30,7 @@ The book supplies channel, measurement, and capacity tools. Three steps use the 
 3. The [coding proof](../science/syndrome-first.md) uses commuting Pauli checks to place the error string in a syndrome bin. The receiver measures the flag block to identify the error inside that bin, corrects the data, and decodes. The stabilizer collision probability and the trine flag spectra connect Chapter 8's measurement bound to a concrete rate.
 
 For a direct route, read [M07–M09](milestones.md#m07--when-does-a-channel-break-entanglement) and then [M16–M19](milestones.md#m16--how-do-the-two-data-outputs-share-a-state) for the converse. Read [M20–M22](milestones.md#m20--where-does-the-small-gram-matrix-come-from) and [M23–M28](milestones.md#m23--what-does-a-stabilizer-syndrome-reveal) for the rate and decoder.
+
+## A fixed memory budget
+
+Apply the Chapter 2 instrument formalism to each outcome operator of the [rank-two flag instrument](../science/matched-memory.md). Verify completeness before comparing rates. Use Chapter 5 to compute the conditional entropy once for the full physical error label and again after the stabilizer cosets have been merged. The [trine hashing converse](../science/memory-converse.md) combines the entropy chain rule and single-qubit posterior spectra to bound the first calculation under arbitrary joint preprocessing.
