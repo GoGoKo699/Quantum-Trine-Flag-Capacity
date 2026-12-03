@@ -78,8 +78,8 @@ Let $C$ be the complete classical record, including the data syndrome, and let $
 
 ```math
 \begin{aligned}
-a_w&=\binom nw(2/3)^w(1/3)^{n-w},\
-A_n&=\sum_{w>n/2}a_w,\
+a_w&=\binom nw(2/3)^w(1/3)^{n-w},\\
+A_n&=\sum_{w>n/2}a_w,\\
 \Delta_n&=\sum_{w>n/2}a_w
 \left[1-h_2\!\left(\frac{1+(\sqrt3/2)^w}{2}\right)\right].
 \end{aligned}
