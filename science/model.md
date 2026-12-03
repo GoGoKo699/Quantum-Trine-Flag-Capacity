@@ -2,7 +2,7 @@
 
 ## One use
 
-Let $B$ be a data qubit at the receiver and $F$ a flag qubit. Define $P_0=X$, $P_1=Y$, $P_2=Z$, and $\omega=e^{2\pi i/3}$. For a calibrated latitude $0\le t\le1$, set
+Let $B$ be a data qubit at the receiver and $F$ a flag qubit. Define $P_0=X$, $P_1=Y$, $P_2=Z$, and $`\omega=e^{2\pi i/3}`$. For a calibrated latitude $`0\le t\le1`$, set
 
 ```math
 |f_j(t)\rangle=\sqrt{1-t}|0\rangle+\sqrt t\,\omega^j|1\rangle,
@@ -13,7 +13,7 @@ Let $B$ be a data qubit at the receiver and $F$ a flag qubit. Define $P_0=X$, $P
 
 The error choice is independent of the input and any reference. Channel uses are independent, with the same $t$ in every use. At $t=1/2$ the three states are the equatorial trine, with squared pairwise overlap $1/4$. Their average density matrix has eigenvalues $1-t,t$. The flag identifies the classical cause only imperfectly.
 
-For any channel $\mathcal M$, the normalized Choi matrix is $(\mathrm{id}\otimes\mathcal M)(|\Phi\rangle\langle\Phi|)$ with $|\Phi\rangle$ a unit maximally entangled vector of the input dimension. All rates use base-two logarithms and count all data-channel uses.
+For any channel $`\mathcal M`$, the normalized Choi matrix is $`(\mathrm{id}\otimes\mathcal M)(|\Phi\rangle\langle\Phi|)`$ with $`|\Phi\rangle`$ a unit maximally entangled vector of the input dimension. All rates use base-two logarithms and count all data-channel uses.
 
 ## Receiver timing
 
@@ -30,7 +30,7 @@ The restriction applies to the timing of decoder access. It leaves arbitrary enc
 
 The [shared-flag extension](shared-extension.md) proves that flags-before-data gives a two-extendible channel at every block size for every $t$. A code of logical dimension $K$ then has entanglement fidelity at most $(1+1/K)/2$. Standard vanishing-error transmission gives zero quantum capacity in this order.
 
-The [degrading-map proof](degradability.md) establishes degradability exactly for $1/5\le t\le4/5$. The complement is entanglement-breaking precisely for $1/3\le t\le2/3$. On the full degradable interval, Pauli covariance gives the exact capacity
+The [degrading-map proof](degradability.md) establishes degradability exactly for $`1/5\le t\le4/5`$. The complement is entanglement-breaking precisely for $`1/3\le t\le2/3`$. On the full degradable interval, Pauli covariance gives the exact capacity
 
 ```math
 Q(\mathcal N_t)=1+h_2(t)-\log_2 3,

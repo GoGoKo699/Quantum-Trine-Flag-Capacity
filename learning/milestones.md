@@ -42,7 +42,7 @@ The first twelve milestones develop the vocabulary needed to compare a physical 
 
 ### M07 · When does a channel break entanglement?
 
-**Understanding target.** Connect measure-and-prepare channels to separable Choi states. Identify the role of partial transpose and the $2\times3$ dimension restriction in the test for separability.
+**Understanding target.** Connect measure-and-prepare channels to separable Choi states. Identify the role of partial transpose and the $`2\times3`$ dimension restriction in the test for separability.
 
 **Dependencies and connection.** Use M02–M04. In the project, the separability test is applied to the complementary channel. See the bridge's Chapter 6 reading and the [rate proof](../science/degradability.md).
 
@@ -86,7 +86,7 @@ The first twelve milestones develop the vocabulary needed to compare a physical 
 
 ### M14 · What does phase-weighted cancellation do?
 
-**Understanding target.** For $\omega=e^{2\pi i/3}$ and $f_j=\sqrt{1-t}\lvert0\rangle+\sqrt{t}\,\omega^j\lvert1\rangle$, use $1+\omega+\omega^2=0$ on each component to show $\sum_j\omega^j f_j=0$.
+**Understanding target.** For $`\omega=e^{2\pi i/3}`$ and $`f_j=\sqrt{1-t}\lvert0\rangle+\sqrt{t}\,\omega^j\lvert1\rangle`$, use $`1+\omega+\omega^2=0`$ on each component to show $`\sum_j\omega^j f_j=0`$.
 
 **Dependencies and connection.** Use M13. The proof chooses amplitudes for a joint extension; rephasing each flag vector preserves the actual flag state. See the [extension proof](../science/shared-extension.md).
 
@@ -98,7 +98,7 @@ The first twelve milestones develop the vocabulary needed to compare a physical 
 
 ### M16 · How do the two data outputs share a state?
 
-**Understanding target.** Interpret $T\lvert j,q\rangle=\lvert\Phi_j\rangle\otimes\sigma_j\lvert q\rangle$. Explain why the swap acts through a matrix with entries given by the signs of $(\sigma_i\sigma_j)^2$, and why it fixes an $XYZ$-supported vector whose components sum to zero.
+**Understanding target.** Interpret $`T\lvert j,q\rangle=\lvert\Phi_j\rangle\otimes\sigma_j\lvert q\rangle`$. Explain why the swap acts through a matrix with entries given by the signs of $`(\sigma_i\sigma_j)^2`$, and why it fixes an $XYZ$-supported vector whose components sum to zero.
 
 **Dependencies and connection.** Combine M14–M15. The flag amplitudes obey this sum constraint as a vector relation, so one quantum flag can appear in the symmetric state for both candidate data outputs. See the [extension proof](../science/shared-extension.md).
 
@@ -116,7 +116,7 @@ The first twelve milestones develop the vocabulary needed to compare a physical 
 
 ### M19 · What can two symmetric receivers jointly guarantee?
 
-**Understanding target.** Apply the encoder to the common input and the same decoder to each extended output. Explain why each receiver's fidelity with the common reference obeys $F_{\mathrm e}\le(1+1/K)/2$ for logical dimension $K$. Interpret the $3/4$ bound at $K=2$.
+**Understanding target.** Apply the encoder to the common input and the same decoder to each extended output. Explain why each receiver's fidelity with the common reference obeys $`F_{\mathrm e}\le(1+1/K)/2`$ for logical dimension $K$. Interpret the $3/4$ bound at $K=2$.
 
 **Dependencies and connection.** Use M02, M08–M09 and M18. The finite-dimensional fidelity bound becomes an all-block zero-capacity statement. See the [extension proof](../science/shared-extension.md).
 
@@ -128,15 +128,15 @@ The first twelve milestones develop the vocabulary needed to compare a physical 
 
 ### M21 · How does partial transpose certify degradability?
 
-**Understanding target.** Follow the block conjugation that takes the complementary Choi partial transpose to $(2I/3-G^{\mathsf T})\otimes I/2$. From Gram eigenvalues $0,t,1-t$, obtain the interval $1/3\le t\le 2/3$ where this test certifies a measure-and-prepare complement.
+**Understanding target.** Follow the block conjugation that takes the complementary Choi partial transpose to $`(2I/3-G^{\mathsf T})\otimes I/2`$. From Gram eigenvalues $0,t,1-t$, obtain the interval $`1/3\le t\le 2/3`$ where this test certifies a measure-and-prepare complement.
 
-**Dependencies and connection.** Combine M07–M08 and M20. The resulting degrading map uses the receiver output to simulate the environment. The endpoint maps and the symmetry-based converse in the same proof extend the exact degradability interval to $1/5\le t\le4/5$. See the [rate proof](../science/degradability.md).
+**Dependencies and connection.** Combine M07–M08 and M20. The resulting degrading map uses the receiver output to simulate the environment. The endpoint maps and the symmetry-based converse in the same proof extend the exact degradability interval to $`1/5\le t\le4/5`$. See the [rate proof](../science/degradability.md).
 
 ### M22 · Where does the exact equatorial rate come from?
 
-**Understanding target.** Use Pauli covariance and concavity to evaluate the maximizing input at $I/2$. Compare the receiver entropy $1+h_2(t)$ and the complementary entropy $\log_2 3$, and specialize to the equator.
+**Understanding target.** Use Pauli covariance and concavity to evaluate the maximizing input at $I/2$. Compare the receiver entropy $1+h_2(t)$ and the complementary entropy $`\log_2 3`$, and specialize to the equator.
 
-**Dependencies and connection.** Use M09, M13 and M21. This gives the unrestricted receiver's capacity throughout the degradable interval. The equatorial value is $\log_2(4/3)$ qubits per use. See the [rate proof](../science/degradability.md).
+**Dependencies and connection.** Use M09, M13 and M21. This gives the unrestricted receiver's capacity throughout the degradable interval. The equatorial value is $`\log_2(4/3)`$ qubits per use. See the [rate proof](../science/degradability.md).
 
 ### M23 · What does a stabilizer syndrome reveal?
 
@@ -164,7 +164,7 @@ The first twelve milestones develop the vocabulary needed to compare a physical 
 
 ### M27 · Why can the equatorial code reach its capacity?
 
-**Understanding target.** Use the maximally mixed average flag at the equator to simplify the coding error bound to $4\,2^k(3/4)^n$. Relate its decay to $k/n\lt\log_2(4/3)$.
+**Understanding target.** Use the maximally mixed average flag at the equator to simplify the coding error bound to $`4\,2^k(3/4)^n`$. Relate its decay to $`k/n\lt\log_2(4/3)`$.
 
 **Dependencies and connection.** Use M22 and M26. The inequality supplies reliable codes at any fixed rate below the exact upper bound. See the [decoder proof](../science/syndrome-first.md).
 

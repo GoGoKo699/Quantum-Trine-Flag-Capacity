@@ -5,9 +5,9 @@
 | Receiver at the equatorial trine | Unassisted quantum rate |
 | --- | ---: |
 | Measure all flags before accessing any data or syndrome | **0**, even with an arbitrary collective flag measurement |
-| Read a stabilizer syndrome, then measure the flags in the indicated bin | **$\log_2(4/3)\approx0.415$ qubits/use**, the full capacity |
+| Read a stabilizer syndrome, then measure the flags in the indicated bin | **$`\log_2(4/3)\approx0.415`$ qubits/use**, the full capacity |
 
-The first row is a finite-block obstruction. For any block size, a shared-flag extension lets two hypothetical data receivers obtain the same classical measurement record. The entanglement fidelity of either receiver is at most $\tfrac34$ for one logical qubit. In the second row, the data syndrome narrows the set of possible error strings before the flags are measured. Data and flag registers exchange classical messages, and the optimal construction uses a collective measurement within the flag register.
+The first row is a finite-block obstruction. For any block size, a shared-flag extension lets two hypothetical data receivers obtain the same classical measurement record. The entanglement fidelity of either receiver is at most $`\tfrac34`$ for one logical qubit. In the second row, the data syndrome narrows the set of possible error strings before the flags are measured. Data and flag registers exchange classical messages, and the optimal construction uses a collective measurement within the flag register.
 
 Individual flag measurements also give a positive rate. A five-use repetition code chooses a measurement basis for each flag using four syndrome bits. Its logical output supports rates approaching $0.0113032$ qubits per physical use with outer hashing.
 
@@ -17,7 +17,7 @@ Individual flag measurements also give a positive rate. A five-use repetition co
 | --- | --- |
 | What does the sender, flag processor and decoder receive? | [Model and capacity statements](science/model.md) |
 | Why does every measurement made before the syndrome give zero rate? | [Shared quantum flag and the broadcast extension](science/shared-extension.md) |
-| Why is the coherent capacity exactly $\log_2(4/3)$? | [Complement and degradability](science/degradability.md) |
+| Why is the coherent capacity exactly $`\log_2(4/3)`$? | [Complement and degradability](science/degradability.md) |
 | How does a stabilizer syndrome select a useful flag measurement? | [Syndrome-first decoding](science/syndrome-first.md) |
 | How much quantum flag memory crosses the timing boundary? | [Memory and syndrome resources](science/resources.md) |
 | Does flag noise remove the separation? | [Robustness](science/robustness.md) |

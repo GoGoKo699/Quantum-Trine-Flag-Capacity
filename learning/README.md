@@ -6,7 +6,7 @@ The [30 milestones](milestones.md) develop the answer in two phases. Twelve back
 
 ## A two-use example
 
-Start with the code space spanned by $\lvert00\rangle$ and $\lvert11\rangle$. The receiver measures $Z_1Z_2$ after transmission. Either $X$ or $Y$ flips the computational-basis value, while $Z$ leaves it unchanged. An outcome of $-1$ therefore says that exactly one site had an $X$ or $Y$ error. It leaves four possible strings, $XZ,YZ,ZX,ZY$. The check reveals which parity subspace contains the data, preserving the unknown superposition inside that subspace.
+Start with the code space spanned by $`\lvert00\rangle`$ and $`\lvert11\rangle`$. The receiver measures $Z_1Z_2$ after transmission. Either $X$ or $Y$ flips the computational-basis value, while $Z$ leaves it unchanged. An outcome of $-1$ therefore says that exactly one site had an $X$ or $Y$ error. It leaves four possible strings, $XZ,YZ,ZX,ZY$. The check reveals which parity subspace contains the data, preserving the unknown superposition inside that subspace.
 
 The receiver can now pick a flag measurement for those four strings. An outcome of $+1$ instead leaves $ZZ,XX,XY,YX,YY$ as the candidates. The two outcomes give different ensembles of flag states and therefore different discrimination tasks. Choosing a pretty-good measurement for each syndrome and then applying the guessed Pauli correction gives entanglement fidelity about $0.75113$ for this two-use code. Longer stabilizer codes use more commuting checks to create smaller candidate lists. A five-use repetition code has a positive asymptotic rate after concatenation with a hashing code, using only a separate projective measurement on each flag. See the [decoder proof](../science/syndrome-first.md).
 
