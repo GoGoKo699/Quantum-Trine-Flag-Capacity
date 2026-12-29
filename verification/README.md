@@ -8,6 +8,8 @@ python verification/check_channel.py
 python verification/check_degradability.py
 python verification/check_decoder.py
 python verification/check_flag_memory.py
+python verification/check_pencils.py
+python verification/check_mixed_flags.py
 ```
 
 | Check | Coverage and expected observation |
@@ -16,6 +18,15 @@ python verification/check_flag_memory.py
 | `check_degradability.py` | Checks the exact endpoint degrading map, Fourier matching coefficients and scalar dual identities used to delimit the degradable interval. |
 | `check_decoder.py` | Checks the two-use syndrome-conditioned square-root measurements and enumerates the classical records of the individual-flag repetition code. The two-use entanglement fidelity is approximately 0.75112834. The five-use logical coherent information is approximately 0.05651617 bits per block. |
 | `check_flag_memory.py` | Verifies completeness, the two-use encoded baselines and explicit rank-two instrument, and selected longer degenerate codes at $q=1/2$. The two-use rank-two rate is approximately 0.1822358 qubits per use. |
+
+## Mixed-flag certificate
+
+[The sign proof](../science/mixed-flags.md) uses two finite checks. Run with assertions enabled. The symbolic check uses SymPy, and the rational check uses only the Python standard library.
+
+- `check_pencils.py` expands the two characteristic polynomials directly from arbitrary symbolic Bloch components and visibility.
+- `check_mixed_flags.py` verifies the six coefficient bounds, the start of the analytic tail inequality and the negative center value. It encloses the five-use block value at 83% in (0.00097104, 0.00097105) bits, checks positivity at 82.95% and rejects the four-use repetition input at 83%. Printed decimals are for inspection. All assertions compare exact fractions.
+
+The monotone integral comparison, convexity in squared radius, data processing and the asymptotic coding theorem supply the remaining steps. There is no search over a mesh of input states in the certificate.
 
 The [shared-flag proof](../science/shared-extension.md) establishes the all-block converse. The [degrading-map derivation](../science/degradability.md) and the [stabilizer coding proof](../science/syndrome-first.md) establish the asymptotic rates. These executable checks validate the algebra and finite examples in those arguments.
 

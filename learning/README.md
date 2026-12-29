@@ -15,3 +15,7 @@ The reverse order allows an arbitrary joint measurement of all flags before the 
 ## What changes when one flag qubit survives?
 
 Keep the same code and suppose the two flags must be reduced to one residual qubit before the syndrome arrives. Derive the classical syndrome and logical Pauli labels separately. Then merge the errors in each stabilizer coset before evaluating the conditional entropy of the logical label. Compare this with the raw error-string hashing entropy, where the physical labels stay distinct. The [matched-memory investigation](../science/matched-memory.md) gives both calculations and the [raw-error converse](../science/memory-converse.md) links the storage budget to the exact raw hashing frontier.
+
+## What if no one-use state carries positive coherent information?
+
+The two-use example groups errors by the data flip pattern. Keep the flag matrices themselves and compare each pattern to its bitwise complement. For a purification of the repeated input, off-diagonal blocks distinguish errors with the same data flip and opposite phase. Tracking these blocks gives the [mixed-flag calculation](../science/mixed-flags.md) in M30. At visibility 0.83, the two entropies for five uses are about 9.06763 and 9.06666 bits. Their small difference is positive even though no single-qubit input has positive coherent information.

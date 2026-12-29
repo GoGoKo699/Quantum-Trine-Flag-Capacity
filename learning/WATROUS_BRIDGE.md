@@ -34,3 +34,7 @@ For a direct route, read [M07–M09](milestones.md#m07--when-does-a-channel-brea
 ## A fixed memory budget
 
 Apply the Chapter 2 instrument formalism to each outcome operator of the [rank-two flag instrument](../science/matched-memory.md). Verify completeness before comparing rates. Use Chapter 5 to compute the conditional entropy once for the full physical error label and again after the stabilizer cosets have been merged. The [trine hashing converse](../science/memory-converse.md) combines the entropy chain rule and single-qubit posterior spectra to bound the first calculation under arbitrary joint preprocessing.
+
+## A block can change the sign
+
+Read [Chapter 8, Definition 8.14 and Proposition 8.15](https://cs.uwaterloo.ca/~watrous/TQI/TQI.8.pdf#page=11) for coherent information and processing at the output. The receiver register here includes every retained flag. [Theorem 8.55 and Eq. (8.427)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.8.pdf#page=75) turn a positive block value into a rate after dividing by the block size. Apply this distinction to [M30](milestones.md#m30--how-do-the-converse-and-decoder-fit-together). For the [mixed trine](../science/mixed-flags.md) we still need two channel-specific steps, a bound along every Bloch ray and a joint spectrum for a repetition input. The sign proof uses natural logarithms internally. Divide by the natural logarithm of two to recover bits.
