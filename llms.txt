@@ -13,9 +13,11 @@
 - [Matched trine memory](science/matched-memory.md): finite encoded tests at half a flag qubit per use.
 - [Raw error-string hashing converse](science/memory-converse.md): exact equatorial hashing frontier for collective early flag instruments.
 - [Robustness](science/robustness.md): noisy flags and a neighborhood of split-output channels.
+- [Mixed-flag superadditivity](science/mixed-flags.md) proves the one-use maximum is zero despite a positive five-use coherent information for joint decoding at visibility 0.8295 through 0.83. Keep this witness separate from the pure-flag individual measurement code.
 
 ## Study and reproduce
 
 - [Learning route](learning/README.md): shared milestones and the single Watrous educational anchor.
+- [Milestones](learning/milestones.md) connects the access restrictions with the pure and mixed cases.
 - [Verification](verification/README.md): reproduction commands and their proof boundaries.
 - [Related work](references/RELATED_WORK.md): inherited model, cloning and coding tools.

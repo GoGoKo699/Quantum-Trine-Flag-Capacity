@@ -39,3 +39,7 @@ h_2(t)=-t\log_2t-(1-t)\log_2(1-t).
 ```
 
 The [syndrome-first decoder](syndrome-first.md) achieves every positive rate below the right-hand side wherever the expression is positive. Its asymptotic argument uses random stabilizers and a syndrome-conditioned POVM on the flags. At the equator, a five-use repetition code followed by outer hashing also produces a positive rate with individual flag measurements. The [resource account](resources.md) addresses sustained quantum flag memory, early syndrome bits, and the circuit assumptions of the decoders.
+
+## Mixed equatorial flags
+
+To vary the quality of the record independently of latitude, keep the equatorial rays and apply [depolarization](robustness.md) of visibility $`v`$ to each flag. The [five-use witness](mixed-flags.md) uses the coherent receiver. At $`v=0.83`$ its positive rate rules out degradability because the best one-use coherent information vanishes. The pure-state degradability interval above refers only to the unperturbed family.

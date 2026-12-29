@@ -184,4 +184,6 @@ The first twelve milestones develop the vocabulary needed to compare a physical 
 
 **Understanding target.** Starting with the same channel and the same transmission test, explain the shared-flag extension and the syndrome-conditioned code. Recover the exact equatorial rate in one order and the finite-block one-qubit fidelity obstruction in the other.
 
+For [depolarized flags](../science/mixed-flags.md), distinguish the zero one-use maximum from zero capacity. Explain why the squared-radius chord controls pure and mixed inputs, then count the two spectra of the five-use repetition code and convert its block information to a rate.
+
 **Dependencies and connection.** Integrate M13–M29. The flag itself can preserve a capability that every early classical record loses, and a data syndrome identifies how to use that capability. See the [model](../science/model.md), [extension proof](../science/shared-extension.md), [rate proof](../science/degradability.md), and [decoder proof](../science/syndrome-first.md).
