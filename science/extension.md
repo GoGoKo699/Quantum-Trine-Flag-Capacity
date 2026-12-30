@@ -68,4 +68,4 @@ The proof also works for any channel admitting the same type of shared extension
 
 ## Sources and check
 
-The [background on flagged extensions and cloning](../references/RELATED_WORK.md) describes the common Choi construction and the standard [symmetric-extension criterion](https://arxiv.org/abs/0802.1360). The extra step here is the contraction for decoders whose quantum inputs overlap. The [finite check](../verification/check_extension.py) builds the two pulled-back tests by direct tensor contraction and compares their largest eigenvalue to the bound. It requires NumPy.
+The [background on flagged extensions and cloning](../references/RELATED_WORK.md) describes the common Choi construction and the [symmetric-extension criterion of Myhr and Lütkenhaus, Lemma 5](https://arxiv.org/abs/0812.3667). The extra step here is the contraction for decoders whose quantum inputs overlap. The [finite check](../verification/check_extension.py) builds the two pulled-back tests by direct tensor contraction and compares their largest eigenvalue to the bound. It requires NumPy.

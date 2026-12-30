@@ -12,7 +12,7 @@ The nearest portfolio comparison uses binary commuting phase errors and obtains 
 
 Cerf's double-Bell expansion gives the recoupling transform behind Pauli cloning and uses identical marginals to bound quantum transmission. Here the amplitude vector has a shared quantum flag as a coefficient system. Keeping that flag shared gives a marginal extension that can be converted into an ordinary broadcast extension after any flag measurement, including a joint measurement across the whole block. [Quantum cloning and the capacity of the Pauli channel](https://arxiv.org/abs/quant-ph/9803058).
 
-The identification of antidegradability with a symmetric Choi extension and its zero-capacity consequence are established channel facts. The criterion that PPT implies separability of the complementary Choi matrix in dimensions two by three is the low-dimensional Horodecki theorem. [Cubitt–Ruskai–Smith](https://arxiv.org/abs/0802.1360) · [Horodecki–Horodecki–Horodecki](https://doi.org/10.1016/S0375-9601(96)00706-2).
+In [Lemma 5](https://arxiv.org/abs/0812.3667), Myhr and Lütkenhaus show that a channel is antidegradable exactly when its Choi state admits a symmetric extension. Antidegradability implies zero quantum capacity by no-cloning. The criterion that PPT implies separability of the complementary Choi matrix in dimensions two by three is the low-dimensional Horodecki theorem. [Cubitt–Ruskai–Smith](https://arxiv.org/abs/0802.1360) · [Horodecki–Horodecki–Horodecki](https://doi.org/10.1016/S0375-9601(96)00706-2).
 
 ## Stabilizer syndromes and quantum side information
 
