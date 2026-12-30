@@ -31,3 +31,7 @@ The monotone integral comparison, convexity in squared radius, data processing a
 The [shared-flag proof](../science/shared-extension.md) establishes the all-block converse. The [degrading-map derivation](../science/degradability.md) and the [stabilizer coding proof](../science/syndrome-first.md) establish the asymptotic rates. These executable checks validate the algebra and finite examples in those arguments.
 
 Re-run the numerical searches with `python verification/trine_pilot.py`, `python verification/trine_pilot.py --dim 4 --compress --starts 150 --output /tmp/trine_compression_search.json`, `python verification/trine_pilot.py --cycles 0 --output /tmp/trine_joint_instrument.json`, `python verification/logical_input.py /tmp/trine_joint_instrument.json`, `python verification/trine_stabilizer.py`, `python verification/scan_four_use.py`, and `python verification/optimize_detecting.py`. Their finite search scopes are stated in the [matched-memory investigation](../science/matched-memory.md).
+
+## [A limit for arbitrary encoders with a small flag memory](../science/extension.md)
+
+Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and numpy. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.

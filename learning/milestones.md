@@ -187,3 +187,9 @@ The first twelve milestones develop the vocabulary needed to compare a physical 
 For [depolarized flags](../science/mixed-flags.md), distinguish the zero one-use maximum from zero capacity. Explain why the squared-radius chord controls pure and mixed inputs, then count the two spectra of the five-use repetition code and convert its block information to a rate.
 
 **Dependencies and connection.** Integrate M13–M29. The flag itself can preserve a capability that every early classical record loses, and a data syndrome identifies how to use that capability. See the [model](../science/model.md), [extension proof](../science/shared-extension.md), [rate proof](../science/degradability.md), and [decoder proof](../science/syndrome-first.md).
+
+## Apply the final milestone
+
+Factor the logical output into d levels of data and D levels of memory, then diagonalize the sum of the two identity-decoder Bell tests to see why omitting D gives a false upper bound.
+
+[Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)

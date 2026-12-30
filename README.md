@@ -11,6 +11,10 @@ The first row is a finite-block obstruction. For any block size, a shared-flag e
 
 Individual flag measurements also give a positive rate. A five-use repetition code chooses a measurement basis for each flag using four syndrome bits. Its logical output supports rates approaching $0.0113032$ qubits per physical use with outer hashing.
 
+## A limit for every encoding
+
+If the flags leave only D quantum levels before the data arrive, the Bell fidelity for K logical levels is at most **(1 + D/K)/2**, even with unlimited classical records. Three logical qubits and one retained flag qubit give a ceiling of 5/8. The [proof for arbitrary encoders](science/extension.md) compares two possible uses of the same memory. Run the [finite check](verification/check_extension.py) with NumPy.
+
 ## A positive rate hidden from every one-use input
 
 When depolarization reduces the equatorial flags to **83% visibility**, the maximum one-use coherent information is zero. Every mixed input gives a negative value. Yet encoding the two logical basis states as 00000 and 11111 and keeping the flags available to a joint decoder gives more than **0.000194208 qubits per use** with asymptotic outer coding.
