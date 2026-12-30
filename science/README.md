@@ -12,3 +12,7 @@ The data and flag registers arrive on separate interfaces. The mathematical ques
 8. [Mixed flags](mixed-flags.md) proves that the best one-use coherent information vanishes at 83% visibility and computes a positive five-use lower bound.
 
 The all-block converse comes from a shared quantum register that becomes copyable once measured. The capacity formula and the decoder then identify what the timing restriction costs. [Related work](../references/RELATED_WORK.md) credits the inherited channel model, cloning transform, and coding ingredients.
+
+## [A limit for arbitrary encoders with a small flag memory](extension.md)
+
+Every reliable rate is at most the retained flag qubits per use, since Bell fidelity for K logical levels is bounded by (1 + D/K)/2 under any early instrument retaining at most D levels.

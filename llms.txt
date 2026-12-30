@@ -21,3 +21,8 @@
 - [Milestones](learning/milestones.md) connects the access restrictions with the pure and mixed cases.
 - [Verification](verification/README.md): reproduction commands and their proof boundaries.
 - [Related work](references/RELATED_WORK.md): inherited model, cloning and coding tools.
+
+## A limit for arbitrary encoders with a small flag memory
+
+- [Model and proof](science/extension.md) — Every reliable rate is at most the retained flag qubits per use, since Bell fidelity for K logical levels is bounded by (1 + D/K)/2 under any early instrument retaining at most D levels.
+- [Finite check](verification/check_extension.py)
